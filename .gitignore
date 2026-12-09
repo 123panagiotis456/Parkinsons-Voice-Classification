@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local configuration and editors
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated artifacts
+*.keras
+*.h5
+*.pkl
+*.joblib
+results/
+
+# Private thesis documents and temporary Office files
+*.docx
+~$*
